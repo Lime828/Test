@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ShopEase</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="light">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2><i class="fas fa-shopping-bag"></i> ShopEase Admin</h2>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="../index.html">Store</a></li>
+                    <li><a href="index.html" class="active">Dashboard</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="orders.html">Orders</a></li>
+                    <li><a href="users.html">Users</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="admin-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Admin</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Dashboard Content -->
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h1 class="dashboard-title">Admin Dashboard</h1>
+            <div class="dashboard-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Overview</a></li>
+                    <li><a href="analytics.html">Analytics</a></li>
+                    <li><a href="reports.html">Reports</a></li>
+                    <li><a href="settings.html">Settings</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-users stat-icon"></i>
+                    <div class="stat-value">1,248</div>
+                    <div class="stat-label">Total Users</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-shopping-cart stat-icon"></i>
+                    <div class="stat-value">562</div>
+                    <div class="stat-label">Total Orders</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-dollar-sign stat-icon"></i>
+                    <div class="stat-value">$24,568</div>
+                    <div class="stat-label">Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-chart-line stat-icon"></i>
+                    <div class="stat-value">+12.5%</div>
+                    <div class="stat-label">Growth</div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-6">
+                    <h2>Recent Orders</h2>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#ORD-001</td>
+                                    <td>John Doe</td>
+                                    <td>2026-01-15</td>
+                                    <td>$129.99</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-002</td>
+                                    <td>Jane Smith</td>
+                                    <td>2026-02-03</td>
+                                    <td>$89.50</td>
+                                    <td><span class="status shipped">Shipped</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-003</td>
+                                    <td>Robert Johnson</td>
+                                    <td>2026-02-18</td>
+                                    <td>$201.49</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-004</td>
+                                    <td>Emily Davis</td>
+                                    <td>2026-02-22</td>
+                                    <td>$56.75</td>
+                                    <td><span class="status delivered">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-005</td>
+                                    <td>Michael Wilson</td>
+                                    <td>2026-02-25</td>
+                                    <td>$189.99</td>
+                                    <td><span class="status processing">Processing</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <h2>Top Products</h2>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Sales</th>
+                                    <th>Revenue</th>
+                                    <th>Rating</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Wireless Headphones</td>
+                                    <td>42</td>
+                                    <td>$4,199.58</td>
+                                    <td>4.8 <i class="fas fa-star"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Smart Watch</td>
+                                    <td>38</td>
+                                    <td>$7,599.22</td>
+                                    <td>4.6 <i class="fas fa-star"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Bluetooth Speaker</td>
+                                    <td>31</td>
+                                    <td>$2,479.69</td>
+                                    <td>4.7 <i class="fas fa-star"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Gaming Mouse</td>
+                                    <td>27</td>
+                                    <td>$1,349.73</td>
+                                    <td>4.5 <i class="fas fa-star"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Laptop Stand</td>
+                                    <td>25</td>
+                                    <td>$999.75</td>
+                                    <td>4.4 <i class="fas fa-star"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

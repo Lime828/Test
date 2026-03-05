@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Dashboard - ShopEase</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="light">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2><i class="fas fa-shopping-bag"></i> ShopEase Affiliate</h2>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="../index.html">Store</a></li>
+                    <li><a href="index.html" class="active">Dashboard</a></li>
+                    <li><a href="referrals.html">Referrals</a></li>
+                    <li><a href="commissions.html">Commissions</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="affiliate-profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Affiliate</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Affiliate Dashboard Content -->
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h1 class="dashboard-title">Affiliate Dashboard</h1>
+            <div class="dashboard-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Overview</a></li>
+                    <li><a href="performance.html">Performance</a></li>
+                    <li><a href="payments.html">Payments</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-link stat-icon"></i>
+                    <div class="stat-value">12</div>
+                    <div class="stat-label">Active Links</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-mouse-pointer stat-icon"></i>
+                    <div class="stat-value">1,248</div>
+                    <div class="stat-label">Clicks</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-shopping-cart stat-icon"></i>
+                    <div class="stat-value">86</div>
+                    <div class="stat-label">Conversions</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-dollar-sign stat-icon"></i>
+                    <div class="stat-value">$1,248.50</div>
+                    <div class="stat-label">Earned</div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-6">
+                    <h2>Recent Referrals</h2>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Referral ID</th>
+                                    <th>Date</th>
+                                    <th>Product</th>
+                                    <th>Commission</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#REF-001</td>
+                                    <td>2026-01-15</td>
+                                    <td>Wireless Headphones</td>
+                                    <td>$12.99</td>
+                                    <td><span class="status approved">Approved</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#REF-002</td>
+                                    <td>2026-02-03</td>
+                                    <td>Smart Watch</td>
+                                    <td>$19.99</td>
+                                    <td><span class="status approved">Approved</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#REF-003</td>
+                                    <td>2026-02-18</td>
+                                    <td>Bluetooth Speaker</td>
+                                    <td>$7.99</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#REF-004</td>
+                                    <td>2026-02-22</td>
+                                    <td>Gaming Mouse</td>
+                                    <td>$4.99</td>
+                                    <td><span class="status approved">Approved</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#REF-005</td>
+                                    <td>2026-02-25</td>
+                                    <td>Laptop Stand</td>
+                                    <td>$3.99</td>
+                                    <td><span class="status paid">Paid</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <h2>Top Performing Products</h2>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Referrals</th>
+                                    <th>Commission Rate</th>
+                                    <th>Earned</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Wireless Headphones</td>
+                                    <td>15</td>
+                                    <td>10%</td>
+                                    <td>$194.85</td>
+                                </tr>
+                                <tr>
+                                    <td>Smart Watch</td>
+                                    <td>12</td>
+                                    <td>10%</td>
+                                    <td>$239.88</td>
+                                </tr>
+                                <tr>
+                                    <td>Bluetooth Speaker</td>
+                                    <td>8</td>
+                                    <td>10%</td>
+                                    <td>$63.92</td>
+                                </tr>
+                                <tr>
+                                    <td>Gaming Mouse</td>
+                                    <td>11</td>
+                                    <td>10%</td>
+                                    <td>$54.89</td>
+                                </tr>
+                                <tr>
+                                    <td>Laptop Stand</td>
+                                    <td>9</td>
+                                    <td>10%</td>
+                                    <td>$35.91</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="affiliate-links-section">
+                <h2>Your Affiliate Links</h2>
+                <div class="affiliate-links">
+                    <div class="affiliate-link-item">
+                        <label>Homepage Link:</label>
+                        <div class="affiliate-link">
+                            <input type="text" value="https://shopease.com/?ref=AF12345" readonly>
+                            <button class="copy-btn" data-link="https://shopease.com/?ref=AF12345">Copy</button>
+                        </div>
+                    </div>
+                    <div class="affiliate-link-item">
+                        <label>Wireless Headphones:</label>
+                        <div class="affiliate-link">
+                            <input type="text" value="https://shopease.com/product/headphones?ref=AF12345" readonly>
+                            <button class="copy-btn" data-link="https://shopease.com/product/headphones?ref=AF12345">Copy</button>
+                        </div>
+                    </div>
+                    <div class="affiliate-link-item">
+                        <label>Smart Watch:</label>
+                        <div class="affiliate-link">
+                            <input type="text" value="https://shopease.com/product/watch?ref=AF12345" readonly>
+                            <button class="copy-btn" data-link="https://shopease.com/product/watch?ref=AF12345">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="affiliate.js"></script>
+</body>
+</html>

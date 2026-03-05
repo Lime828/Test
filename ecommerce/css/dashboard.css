@@ -1,0 +1,114 @@
+/* Dashboard-specific styles */
+
+/* Status badges */
+.status {
+    padding: 0.25rem 0.5rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.status.completed, .status.approved, .status.delivered {
+    background-color: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+}
+
+.status.pending, .status.processing {
+    background-color: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+}
+
+.status.shipped {
+    background-color: rgba(0, 123, 255, 0.2);
+    color: #007bff;
+}
+
+.status.paid {
+    background-color: rgba(13, 202, 240, 0.2);
+    color: #17a2b8;
+}
+
+/* Grid layout for dashboard */
+.row {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.col-6 {
+    flex: 1;
+    min-width: 0; /* Allows flex items to shrink below their content size */
+}
+
+/* Affiliate links section */
+.affiliate-links-section {
+    margin-top: 2rem;
+}
+
+.affiliate-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.affiliate-link-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.affiliate-link-item label {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.affiliate-link {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.affiliate-link input {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid var(--glass-border);
+    border-radius: 5px;
+    background: var(--glass-bg);
+    color: var(--text-color);
+}
+
+.copy-btn {
+    padding: 0.5rem 1rem;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.copy-btn:hover {
+    background: #5d4de0;
+}
+
+/* Product cards in dashboard */
+.dashboard-content .product-card {
+    width: 200px;
+}
+
+/* Responsive adjustments for dashboard */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+    
+    .dashboard-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+    
+    .dashboard-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

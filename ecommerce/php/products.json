@@ -1,0 +1,64 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Headphones",
+      "price": 99.99,
+      "image": "https://via.placeholder.com/250x200?text=Headphones",
+      "description": "High-quality wireless headphones with noise cancellation.",
+      "category": "Electronics",
+      "stock": 50,
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "title": "Smart Watch",
+      "price": 199.99,
+      "image": "https://via.placeholder.com/250x200?text=Smart+Watch",
+      "description": "Feature-rich smartwatch with health monitoring.",
+      "category": "Electronics",
+      "stock": 30,
+      "rating": 4.6
+    },
+    {
+      "id": 3,
+      "title": "Bluetooth Speaker",
+      "price": 79.99,
+      "image": "https://via.placeholder.com/250x200?text=Speaker",
+      "description": "Portable Bluetooth speaker with excellent sound quality.",
+      "category": "Electronics",
+      "stock": 40,
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "title": "Gaming Mouse",
+      "price": 49.99,
+      "image": "https://via.placeholder.com/250x200?text=Gaming+Mouse",
+      "description": "Ergonomic gaming mouse with customizable RGB lighting.",
+      "category": "Electronics",
+      "stock": 60,
+      "rating": 4.5
+    },
+    {
+      "id": 5,
+      "title": "Laptop Stand",
+      "price": 39.99,
+      "image": "https://via.placeholder.com/250x200?text=Laptop+Stand",
+      "description": "Adjustable laptop stand for better ergonomics.",
+      "category": "Accessories",
+      "stock": 25,
+      "rating": 4.4
+    },
+    {
+      "id": 6,
+      "title": "Phone Case",
+      "price": 24.99,
+      "image": "https://via.placeholder.com/250x200?text=Phone+Case",
+      "description": "Protective phone case with stylish design.",
+      "category": "Accessories",
+      "stock": 100,
+      "rating": 4.3
+    }
+  ]
+}
